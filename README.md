@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ahsan Ahmad Shah
 
-<!--
-**SayedAhsan2006/SayedAhsan2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BS Computer Science student at the University of Swat, Pakistan.
 
-Here are some ideas to get you started:
+## Interests
+- Cybersecurity
+- Computer Networking
+- Programming and problem-solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- C++ programming
+- Operating Systems
+- Computer Networks
+- Cybersecurity fundamentals
+
+## My Goal
+I'm focused on building strong computer science foundations, developing practical technical skills, and documenting my learning journey through projects.
